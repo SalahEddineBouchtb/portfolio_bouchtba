@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - BOUCHTBA SALAH EDDINE</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family: 'Inter', sans-serif;}
+a {text-decoration:none; color:#fff;}
+body {
+    background: linear-gradient(135deg, #034752, #E62768);
+    color:#fff;
+    transition: background 0.5s;
+}
+
+/* Header */
+header {
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(12px);
+    padding: 50px 20px;
+    text-align:center;
+    border-bottom-left-radius:25px;
+    border-bottom-right-radius:25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    animation: fadeIn 2s ease forwards;
+}
+header h1 {font-size:2.8rem; margin-bottom:10px; animation: slideDown 1s ease forwards;}
+header p {font-size:1.1rem; margin:5px 0; animation: fadeIn 2s ease forwards;}
+.btn-home {
+    display:inline-block;
+    margin-top:15px;
+    background:#fff;
+    color:#E62768;
+    padding:10px 25px;
+    border-radius:25px;
+    font-weight:600;
+    transition:0.3s;
+}
+.btn-home:hover {background:#E62768; color:#fff; transform: scale(1.05);}
+
+/* Main sections */
+main {max-width:1100px; margin:40px auto; padding:0 20px;}
+section {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    margin-bottom:25px;
+    padding:30px 35px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeIn 1.5s ease forwards;
+}
+section:hover {transform: translateY(-7px); box-shadow:0 12px 35px rgba(0,0,0,0.35);}
+h2 {
+    color:#fff; 
+    margin-bottom:20px; 
+    border-bottom:3px solid #fff; 
+    display:inline-block; 
+    padding-bottom:5px;
+    position:relative;
+}
+h2::after {
+    content:"";
+    position:absolute;
+    left:0; bottom:-3px;
+    width:0;
+    height:3px;
+    background:#E62768;
+    transition:0.5s;
+}
+h2:hover::after {width:100%;}
+
+/* Skills grid */
+.skills-grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+}
+.skill-item {
+    background: rgba(255,255,255,0.2);
+    padding:20px;
+    border-radius:15px;
+    transition: 0.3s, transform 0.3s;
+}
+.skill-item:hover {
+    background: rgba(255,255,255,0.4);
+    transform: translateY(-5px) scale(1.05);
+}
+
+/* Lists */
+ul {list-style-type:none; padding-left:0;}
+li {margin-bottom:10px; font-size:1rem;}
+
+/* Footer */
+footer {
+    text-align:center;
+    margin:50px 0;
+    font-size:0.95rem;
+    color:#fff;
+    animation: fadeIn 2s ease forwards;
+}
+
+/* Animations */
+@keyframes fadeIn {from {opacity:0;} to{opacity:1;}}
+@keyframes slideDown {from{transform:translateY(-30px); opacity:0;} to{transform:translateY(0); opacity:1;}}
+
+@media(max-width:600px){header h1{font-size:2rem;}}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>BOUCHTBA SALAH EDDINE</h1>
+    <p>Adresse :  Taza</p>
+    <p>Téléphone : 06 80 27 32 69 | Email : bouchtbasalah@gmail.com</p>
+    <p>Expert en développement Web, Mathématiques Appliquées et Intelligence Artificielle</p>
+    <a href="index.html" class="btn-home">Retour à la page principale</a>
+</header>
+
+<main>
+<section>
+    <h2>À PROPOS</h2>
+    <p>Expert en développement et programmation, avec une solide expérience en mathématiques appliquées et intelligence artificielle. Compétent dans le développement web front-end et back-end, modélisation mathématique, algorithmes complexes, sécurité informatique, création de contenus multimédia et animations 2D/3D.</p>
+</section>
+
+<section>
+    <h2>FORMATION</h2>
+    <ul>
+        <li><strong>Baccalauréat 2022 :</strong> Sciences physiques, Lycée alirfane, Taza</li>
+        <li><strong>BTS 2022-2024 :</strong> Multimédia et Conception Web, Lycée Technique, Taza</li>
+        <li><strong>Licence d'Excellence 2024-2025 :</strong> Mathématiques Appliquées à l’Intelligence Machine, Faculté Pluridisciplinaire de Nador</li>
+    </ul>
+</section>
+
+<section>
+    <h2>COMPÉTENCES TECHNIQUES</h2>
+    <div class="skills-grid">
+        <div class="skill-item"><strong>Développement Web :</strong> HTML, CSS, JavaScript, PHP, SQL, MySQL, Python, Flutter, React</div>
+        <div class="skill-item"><strong>Programmation :</strong> POO, Algorithmique, Java, C</div>
+        <div class="skill-item"><strong>Réseaux :</strong> Concepts fondamentaux, DHCP, DNS, Modèle OSI, Service Web</div>
+        <div class="skill-item"><strong>Mathématiques appliquées :</strong> Modélisation mathématique, résolution de problèmes complexes</div>
+        <div class="skill-item"><strong>Intelligence Artificielle :</strong> Python, Machine Learning, Deep Learning, Prolog (Swi Prolog)</div>
+        <div class="skill-item"><strong>Analyse de données :</strong> SPSS</div>
+        <div class="skill-item"><strong>Design et Multimédia :</strong> Photoshop, Illustrator, After Effects, Blender, Audacity, création et animation 2D/3D, traitement audio/vidéo, ergonomie et design d’interfaces</div>
+        <div class="skill-item"><strong>Sécurité des données :</strong> Cryptographie symétrique/asymétrique, fonctions de hachage</div>
+        <div class="skill-item"><strong>Autres :</strong> Gestion de projets, outils bureautiques avancés</div>
+        <div class="skill-item"><strong>Logiciels :</strong> Visual Studio, Dev C++, Eclipse, IntelliJ IDEA, Thonny, Word, Excel, PowerPoint</div>
+    </div>
+</section>
+
+<section>
+    <h2>LANGUES</h2>
+    <ul class="langues">
+        <li>Arabe : intermédiaire</li>
+        <li>Français : niveau B2</li>
+        <li>Anglais : niveau B2</li>
+    </ul>
+</section>
+
+<section>
+    <h2>EXPÉRIENCES PROFESSIONNELLES</h2>
+    <ul>
+        <li>Stage de 7 mois chez Laaroussy Graphics spécialisé dans l'infographie (Industrie Publicitaire et Impression Numérique)</li>
+        <li>Stage de 30 jours en établissement scolaire en tant que développeur d'une application d'impression de certificats scolaires</li>
+        <li>1 an de travail indépendant en conception Web</li>
+    </ul>
+</section>
+
+<section>
+    <h2>QUALITÉS PERSONNELLES</h2>
+    <ul>
+        <li>Capacité à travailler en équipe</li>
+        <li>Forte motivation et volonté d'apprendre de nouvelles compétences</li>
+        <li>Capacité à respecter les délais</li>
+    </ul>
+</section>
+</main>
+
+<footer>
+    &copy; 2025 BOUCHTBA SALAH EDDINE. Tous droits réservés.
+</footer>
+
+</body>
+</html>
